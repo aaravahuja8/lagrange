@@ -1,0 +1,65 @@
+.textbox {
+  width:50%;
+  white-space:nowrap;
+  overflow-x:auto;
+  display:inline-block;
+}
+
+.text-section {
+    width: 100%;
+    margin: 20px auto;
+}
+
+.text-section h2 {
+    margin-bottom: 10px;
+}
+
+.text-section h3 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.text-section p {
+    margin-top: 5px;
+    line-height: 1.6;
+}
+
+.outputo {
+  display: inline-block;
+  margin-left: 30%;
+}
+
+.output, .outputl {
+  white-space: nowrap;
+  overflow-x: auto;
+  display: inline-block;
+}
+
+#stability {
+  margin-left: 32%;
+}
+
+#clear {
+  margin-left: 30px;
+}
+
+.example-box {
+    background-color: #f3f5f7;
+    border-left: 4px solid #6b8cae;
+    padding: 15px 20px;
+    margin: 15px 0 25px 0;
+    border-radius: 5px;
+}
+
+.example-box p {
+    margin: 8px 0;
+}
+
+.example-box strong {
+    color: #333;
+}
+
+table th,
+table td {
+    text-align: center;
+}
